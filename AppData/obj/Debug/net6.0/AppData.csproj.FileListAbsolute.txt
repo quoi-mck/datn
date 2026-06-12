@@ -1,0 +1,57 @@
+C:\Users\asus\Downloads\Sword Art 2024-09-20 [22.05.52] 264.T6\DuAnTotNghiep\AppData\bin\Debug\net6.0\AppData.deps.json
+C:\Users\asus\Downloads\Sword Art 2024-09-20 [22.05.52] 264.T6\DuAnTotNghiep\AppData\bin\Debug\net6.0\AppData.runtimeconfig.json
+C:\Users\asus\Downloads\Sword Art 2024-09-20 [22.05.52] 264.T6\DuAnTotNghiep\AppData\bin\Debug\net6.0\AppData.dll
+C:\Users\asus\Downloads\Sword Art 2024-09-20 [22.05.52] 264.T6\DuAnTotNghiep\AppData\bin\Debug\net6.0\AppData.pdb
+C:\Users\asus\Downloads\Sword Art 2024-09-20 [22.05.52] 264.T6\DuAnTotNghiep\AppData\obj\Debug\net6.0\AppData.csproj.AssemblyReference.cache
+C:\Users\asus\Downloads\Sword Art 2024-09-20 [22.05.52] 264.T6\DuAnTotNghiep\AppData\obj\Debug\net6.0\AppData.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asus\Downloads\Sword Art 2024-09-20 [22.05.52] 264.T6\DuAnTotNghiep\AppData\obj\Debug\net6.0\AppData.AssemblyInfoInputs.cache
+C:\Users\asus\Downloads\Sword Art 2024-09-20 [22.05.52] 264.T6\DuAnTotNghiep\AppData\obj\Debug\net6.0\AppData.AssemblyInfo.cs
+C:\Users\asus\Downloads\Sword Art 2024-09-20 [22.05.52] 264.T6\DuAnTotNghiep\AppData\obj\Debug\net6.0\AppData.csproj.CoreCompileInputs.cache
+C:\Users\asus\Downloads\Sword Art 2024-09-20 [22.05.52] 264.T6\DuAnTotNghiep\AppData\obj\Debug\net6.0\AppData.sourcelink.json
+C:\Users\asus\Downloads\Sword Art 2024-09-20 [22.05.52] 264.T6\DuAnTotNghiep\AppData\obj\Debug\net6.0\AppData.dll
+C:\Users\asus\Downloads\Sword Art 2024-09-20 [22.05.52] 264.T6\DuAnTotNghiep\AppData\obj\Debug\net6.0\refint\AppData.dll
+C:\Users\asus\Downloads\Sword Art 2024-09-20 [22.05.52] 264.T6\DuAnTotNghiep\AppData\obj\Debug\net6.0\AppData.pdb
+C:\Users\asus\Downloads\Sword Art 2024-09-20 [22.05.52] 264.T6\DuAnTotNghiep\AppData\obj\Debug\net6.0\AppData.genruntimeconfig.cache
+C:\Users\asus\Downloads\Sword Art 2024-09-20 [22.05.52] 264.T6\DuAnTotNghiep\AppData\obj\Debug\net6.0\ref\AppData.dll
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\AppData\bin\Debug\net6.0\AppData.deps.json
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\AppData\bin\Debug\net6.0\AppData.runtimeconfig.json
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\AppData\bin\Debug\net6.0\AppData.dll
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\AppData\bin\Debug\net6.0\AppData.pdb
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.AssemblyInfo.cs
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.dll
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\refint\AppData.dll
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.pdb
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.genruntimeconfig.cache
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\ref\AppData.dll
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\bin\Debug\net6.0\AppData.deps.json
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\bin\Debug\net6.0\AppData.runtimeconfig.json
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\bin\Debug\net6.0\AppData.dll
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\bin\Debug\net6.0\AppData.pdb
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.AssemblyInfo.cs
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.dll
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\refint\AppData.dll
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.pdb
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.genruntimeconfig.cache
+C:\Users\Admin\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\ref\AppData.dll
+C:\Users\kiet\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\bin\Debug\net6.0\AppData.deps.json
+C:\Users\kiet\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\bin\Debug\net6.0\AppData.runtimeconfig.json
+C:\Users\kiet\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\bin\Debug\net6.0\AppData.dll
+C:\Users\kiet\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\bin\Debug\net6.0\AppData.pdb
+C:\Users\kiet\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.csproj.AssemblyReference.cache
+C:\Users\kiet\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kiet\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.AssemblyInfoInputs.cache
+C:\Users\kiet\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.AssemblyInfo.cs
+C:\Users\kiet\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.csproj.CoreCompileInputs.cache
+C:\Users\kiet\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.dll
+C:\Users\kiet\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\refint\AppData.dll
+C:\Users\kiet\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.pdb
+C:\Users\kiet\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\AppData.genruntimeconfig.cache
+C:\Users\kiet\Downloads\DuAnTotNghiep_Update7_1234567Aa@\DuAnTotNghiep_Update7_1234567Aa@\AppData\obj\Debug\net6.0\ref\AppData.dll

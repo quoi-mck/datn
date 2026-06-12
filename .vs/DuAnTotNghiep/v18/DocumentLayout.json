@@ -1,0 +1,285 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|c:\\users\\kiet\\downloads\\duantotnghiep_update7_1234567aa@\\duantotnghiep_update7_1234567aa@\\appapi\\controllers\\chatlieucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|solutionrelative:appapi\\controllers\\chatlieucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B55134-E679-48FD-8FDF-8F1B2C6FF586}|AppData\\AppData.csproj|c:\\users\\kiet\\downloads\\duantotnghiep_update7_1234567aa@\\duantotnghiep_update7_1234567aa@\\appdata\\viewmodels\\voucherview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B55134-E679-48FD-8FDF-8F1B2C6FF586}|AppData\\AppData.csproj|solutionrelative:appdata\\viewmodels\\voucherview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|c:\\users\\kiet\\downloads\\duantotnghiep_update7_1234567aa@\\duantotnghiep_update7_1234567aa@\\appview\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B55134-E679-48FD-8FDF-8F1B2C6FF586}|AppData\\AppData.csproj|c:\\users\\kiet\\downloads\\duantotnghiep_update7_1234567aa@\\duantotnghiep_update7_1234567aa@\\appdata\\viewmodels\\allviewsp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B55134-E679-48FD-8FDF-8F1B2C6FF586}|AppData\\AppData.csproj|solutionrelative:appdata\\viewmodels\\allviewsp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|c:\\users\\kiet\\downloads\\duantotnghiep_update7_1234567aa@\\duantotnghiep_update7_1234567aa@\\appview\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|c:\\users\\kiet\\downloads\\duantotnghiep_update7_1234567aa@\\duantotnghiep_update7_1234567aa@\\appview\\views\\quanlyhoadon\\_quanlyhoadon.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\views\\quanlyhoadon\\_quanlyhoadon.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|c:\\users\\kiet\\downloads\\duantotnghiep_update7_1234567aa@\\duantotnghiep_update7_1234567aa@\\appapi\\appapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|solutionrelative:appapi\\appapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B55134-E679-48FD-8FDF-8F1B2C6FF586}|AppData\\AppData.csproj|c:\\users\\kiet\\downloads\\duantotnghiep_update7_1234567aa@\\duantotnghiep_update7_1234567aa@\\appdata\\models\\assignmentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B55134-E679-48FD-8FDF-8F1B2C6FF586}|AppData\\AppData.csproj|solutionrelative:appdata\\models\\assignmentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|c:\\users\\kiet\\downloads\\duantotnghiep_update7_1234567aa@\\duantotnghiep_update7_1234567aa@\\appview\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|c:\\users\\kiet\\downloads\\duantotnghiep_update7_1234567aa@\\duantotnghiep_update7_1234567aa@\\appview\\wwwroot\\admin\\vendor\\apexcharts\\apexcharts.amd.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\wwwroot\\admin\\vendor\\apexcharts\\apexcharts.amd.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|c:\\users\\kiet\\downloads\\duantotnghiep_update7_1234567aa@\\duantotnghiep_update7_1234567aa@\\appview\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|c:\\users\\kiet\\downloads\\duantotnghiep_update7_1234567aa@\\duantotnghiep_update7_1234567aa@\\appview\\views\\home\\contacts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\views\\home\\contacts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|c:\\users\\kiet\\downloads\\duantotnghiep_update7_1234567aa@\\duantotnghiep_update7_1234567aa@\\appapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{81A30792-7B87-4DE2-A50C-D9D30FD1B4AF}|AppAPI\\AppAPI.csproj|solutionrelative:appapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9B55134-E679-48FD-8FDF-8F1B2C6FF586}|AppData\\AppData.csproj|c:\\users\\kiet\\downloads\\duantotnghiep_update7_1234567aa@\\duantotnghiep_update7_1234567aa@\\appdata\\models\\voucher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9B55134-E679-48FD-8FDF-8F1B2C6FF586}|AppData\\AppData.csproj|solutionrelative:appdata\\models\\voucher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|c:\\users\\kiet\\downloads\\duantotnghiep_update7_1234567aa@\\duantotnghiep_update7_1234567aa@\\appview\\wwwroot\\admin\\vendor\\apexcharts\\apexcharts.esm.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\wwwroot\\admin\\vendor\\apexcharts\\apexcharts.esm.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|c:\\users\\kiet\\downloads\\duantotnghiep_update7_1234567aa@\\duantotnghiep_update7_1234567aa@\\appview\\wwwroot\\admin\\vendor\\apexcharts\\apexcharts.common.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{73EA9167-E47C-4746-AC59-EB7916C380BD}|AppView\\AppView.csproj|solutionrelative:appview\\wwwroot\\admin\\vendor\\apexcharts\\apexcharts.common.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChatLieuController.cs",
+              "DocumentMoniker": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppAPI\\Controllers\\ChatLieuController.cs",
+              "RelativeDocumentMoniker": "AppAPI\\Controllers\\ChatLieuController.cs",
+              "ToolTip": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppAPI\\Controllers\\ChatLieuController.cs",
+              "RelativeToolTip": "AppAPI\\Controllers\\ChatLieuController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAEgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T13:15:02.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VoucherView.cs",
+              "DocumentMoniker": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppData\\ViewModels\\VoucherView.cs",
+              "RelativeDocumentMoniker": "AppData\\ViewModels\\VoucherView.cs",
+              "ToolTip": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppData\\ViewModels\\VoucherView.cs",
+              "RelativeToolTip": "AppData\\ViewModels\\VoucherView.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAEwAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T13:14:45.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppView\\Program.cs",
+              "RelativeDocumentMoniker": "AppView\\Program.cs",
+              "ToolTip": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppView\\Program.cs",
+              "RelativeToolTip": "AppView\\Program.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T13:14:36.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AllViewSp.cs",
+              "DocumentMoniker": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppData\\ViewModels\\AllViewSp.cs",
+              "RelativeDocumentMoniker": "AppData\\ViewModels\\AllViewSp.cs",
+              "ToolTip": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppData\\ViewModels\\AllViewSp.cs",
+              "RelativeToolTip": "AppData\\ViewModels\\AllViewSp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T13:14:19.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppView\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "AppView\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppView\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "AppView\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAUwIkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T04:57:33.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_QuanLyHoaDon.cshtml",
+              "DocumentMoniker": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppView\\Views\\QuanLyHoaDon\\_QuanLyHoaDon.cshtml",
+              "RelativeDocumentMoniker": "AppView\\Views\\QuanLyHoaDon\\_QuanLyHoaDon.cshtml",
+              "ToolTip": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppView\\Views\\QuanLyHoaDon\\_QuanLyHoaDon.cshtml",
+              "RelativeToolTip": "AppView\\Views\\QuanLyHoaDon\\_QuanLyHoaDon.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T04:54:05.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Contacts.cshtml",
+              "DocumentMoniker": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppView\\Views\\Home\\Contacts.cshtml",
+              "RelativeDocumentMoniker": "AppView\\Views\\Home\\Contacts.cshtml",
+              "ToolTip": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppView\\Views\\Home\\Contacts.cshtml",
+              "RelativeToolTip": "AppView\\Views\\Home\\Contacts.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-12T18:05:11.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppView\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "AppView\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppView\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "AppView\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALcHAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T12:14:26.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "apexcharts.amd.js",
+              "DocumentMoniker": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppView\\wwwroot\\Admin\\vendor\\apexcharts\\apexcharts.amd.js",
+              "RelativeDocumentMoniker": "AppView\\wwwroot\\Admin\\vendor\\apexcharts\\apexcharts.amd.js",
+              "ToolTip": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppView\\wwwroot\\Admin\\vendor\\apexcharts\\apexcharts.amd.js",
+              "RelativeToolTip": "AppView\\wwwroot\\Admin\\vendor\\apexcharts\\apexcharts.amd.js",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAEAAAADQQgAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-11T10:29:03.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppView\\appsettings.json",
+              "RelativeDocumentMoniker": "AppView\\appsettings.json",
+              "ToolTip": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppView\\appsettings.json",
+              "RelativeToolTip": "AppView\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-11T10:29:03.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppAPI\\AppAPI.csproj",
+              "RelativeDocumentMoniker": "AppAPI\\AppAPI.csproj",
+              "ToolTip": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppAPI\\AppAPI.csproj",
+              "RelativeToolTip": "AppAPI\\AppAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-11T10:29:03.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AssignmentDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppData\\Models\\AssignmentDBContext.cs",
+              "RelativeDocumentMoniker": "AppData\\Models\\AssignmentDBContext.cs",
+              "ToolTip": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppData\\Models\\AssignmentDBContext.cs",
+              "RelativeToolTip": "AppData\\Models\\AssignmentDBContext.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAAC0AAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T10:53:48.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "AppAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppAPI\\appsettings.json",
+              "RelativeToolTip": "AppAPI\\appsettings.json",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABEAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-11T10:29:03.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "apexcharts.common.js",
+              "DocumentMoniker": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppView\\wwwroot\\Admin\\vendor\\apexcharts\\apexcharts.common.js",
+              "RelativeDocumentMoniker": "AppView\\wwwroot\\Admin\\vendor\\apexcharts\\apexcharts.common.js",
+              "ToolTip": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppView\\wwwroot\\Admin\\vendor\\apexcharts\\apexcharts.common.js",
+              "RelativeToolTip": "AppView\\wwwroot\\Admin\\vendor\\apexcharts\\apexcharts.common.js",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAUAAAB1MAYAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-11T10:29:03.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "apexcharts.esm.js",
+              "DocumentMoniker": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppView\\wwwroot\\Admin\\vendor\\apexcharts\\apexcharts.esm.js",
+              "RelativeDocumentMoniker": "AppView\\wwwroot\\Admin\\vendor\\apexcharts\\apexcharts.esm.js",
+              "ToolTip": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppView\\wwwroot\\Admin\\vendor\\apexcharts\\apexcharts.esm.js",
+              "RelativeToolTip": "AppView\\wwwroot\\Admin\\vendor\\apexcharts\\apexcharts.esm.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABoMAYAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-11T10:29:03.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Voucher.cs",
+              "DocumentMoniker": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppData\\Models\\Voucher.cs",
+              "RelativeDocumentMoniker": "AppData\\Models\\Voucher.cs",
+              "ToolTip": "C:\\Users\\kiet\\Downloads\\DuAnTotNghiep_Update7_1234567Aa@\\DuAnTotNghiep_Update7_1234567Aa@\\AppData\\Models\\Voucher.cs",
+              "RelativeToolTip": "AppData\\Models\\Voucher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T10:29:03.15Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
